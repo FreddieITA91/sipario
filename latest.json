@@ -1,0 +1,17 @@
+{
+  "code": 4,
+  "name": "1.3",
+  "notes": [
+    "Film interi e recenti dai distributori, al posto della vecchia raccolta",
+    "Recupera spazio: copie più leggere alla stessa risoluzione",
+    "Nel catalogo ogni copertina dice quando il video verrà rimosso",
+    "Cartellone in alto nella Home, nuova grafica e nuove animazioni"
+  ],
+  "apk": {
+    "arm64-v8a": {
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.3-arm64-v8a.apk",
+      "size": 74600281,
+      "sha256": "b787a737f5eb0698908e6793b5327811ce71d4116a002d98ef5df5cee4e4b28b"
+    }
+  }
+}
