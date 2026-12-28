@@ -1,17 +1,15 @@
 {
-  "code": 14,
-  "name": "1.7",
+  "code": 15,
+  "name": "1.8",
   "notes": [
-    "TV collegata: le pagine scorrono in modo fluido, senza lo schermo nero tra una e l'altra",
-    "TV: chiuso un video, la pagina torna da sola",
-    "Icone in alto: un tocco accende e spegne TV e Insieme, tieni premuto per le opzioni",
-    "YouTube sulla TV: titolo e audio in lingua originale, con i capitoli"
+    "In Esplora: «Guarda tramite il telefono» scarica il video, lo manda alla TV senza la pubblicità di YouTube e alla fine lo cancella",
+    "In Impostazioni, Sulla TV: scegli quale dei due modi viene per primo"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.7-arm64-v8a.apk",
-      "size": 74888505,
-      "sha256": "82a71e1201b49c33f2993c5038e01e7d2d88d4b91ca783cf6278a67deedd6f2e"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.8-arm64-v8a.apk",
+      "size": 74900797,
+      "sha256": "d6f8f56f7383ec62281b8116c132deeec816e8a3403d1457567b6a9436b0d94e"
     }
   }
 }
