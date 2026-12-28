@@ -1,17 +1,17 @@
 {
-  "code": 13,
-  "name": "1.6",
+  "code": 14,
+  "name": "1.7",
   "notes": [
-    "TV: la copia adatta al televisore si prepara da sola, con il caricamento su telefono e TV",
-    "TV: Sipario riconosce il modello e sceglie Full HD o 4K; il formato si può fissare nelle impostazioni",
-    "TV: capitoli anche durante lo streaming",
-    "TV: le copie dei video già visti si cancellano quando scolleghi; per le altre scegli tu quanto tenerle"
+    "TV collegata: le pagine scorrono in modo fluido, senza lo schermo nero tra una e l'altra",
+    "TV: chiuso un video, la pagina torna da sola",
+    "Icone in alto: un tocco accende e spegne TV e Insieme, tieni premuto per le opzioni",
+    "YouTube sulla TV: titolo e audio in lingua originale, con i capitoli"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.6-arm64-v8a.apk",
-      "size": 74853321,
-      "sha256": "33389d87e36c15b2a096e6f4e899645016d1e80084e53e579e88febdc3068b23"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.7-arm64-v8a.apk",
+      "size": 74888505,
+      "sha256": "82a71e1201b49c33f2993c5038e01e7d2d88d4b91ca783cf6278a67deedd6f2e"
     }
   }
 }
