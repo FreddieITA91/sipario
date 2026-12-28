@@ -1,16 +1,17 @@
 {
-  "code": 9,
-  "name": "1.4.3",
+  "code": 10,
+  "name": "1.4.4",
   "notes": [
-    "TV: se il video è troppo pesante, l'app ne prepara una copia adatta alla TV e riprende dallo stesso punto",
-    "TV: durante la visione la ricerca di altri dispositivi e i download si fermano, così il Wi-Fi resta tutto per il video",
-    "TV: se il video va a scatti, la pagina spiega se è il Wi-Fi, il formato o il risparmio energetico"
+    "TV: prima di partire carica una scorta di video, senza abbassare la qualità",
+    "TV: se la scorta finisce, la riempie tutta prima di ripartire invece di andare a scatti",
+    "TV: le copie per la TV mantengono la risoluzione dell'originale, oppure il Full HD se lo scegli",
+    "TV: ti avvisa se il telefono è sulla rete Wi-Fi più lenta"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.4.3-arm64-v8a.apk",
-      "size": 74768265,
-      "sha256": "e9bf5a1e38fbc081efa81e3461f6aa311d99896c6e2454e12ff8ead77c1cc314"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.4.4-arm64-v8a.apk",
+      "size": 74775509,
+      "sha256": "8662e61d4504b4fec74399aa7ce46c98e6af0de6222f58149eb8560d11a5e3e3"
     }
   }
 }
