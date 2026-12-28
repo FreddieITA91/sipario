@@ -1,16 +1,18 @@
 {
-  "code": 5,
-  "name": "1.3.1",
+  "code": 6,
+  "name": "1.4",
   "notes": [
-    "Se YouTube non si apre, Sipario riprova da solo e poi dice il motivo vero",
-    "Quando la rete cambia o torna, la pagina si ricarica da sola",
-    "Ricerca di riserva che funziona anche senza il sito di YouTube"
+    "Sottotitoli scaricati insieme al video, in italiano quando esistono",
+    "Capitoli sulla barra del video e timer di spegnimento, anche in podcast",
+    "Playlist intere con un tocco: diventano una serie con gli episodi in ordine",
+    "Limite di spazio e copia di sicurezza, nelle Impostazioni",
+    "Widget «Continua a guardare» per la schermata iniziale"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.3.1-arm64-v8a.apk",
-      "size": 74614193,
-      "sha256": "93cd836e6619435734f8fc8e626f5bb1385f8572622dfba9943e5d047d48a71a"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.4-arm64-v8a.apk",
+      "size": 74711509,
+      "sha256": "6be9093f6de914dae01c407cfed3b3b50a9349e9e2f9ee18be3d8a1b89ef453e"
     }
   }
 }
