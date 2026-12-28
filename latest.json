@@ -1,16 +1,16 @@
 {
-  "code": 18,
-  "name": "1.9.1",
+  "code": 19,
+  "name": "1.9.2",
   "notes": [
-    "Streaming sulla TV più veloce: parte prima e i salti avanti sono rapidi",
-    "Una scorta in memoria copre i buchi di internet; se la rete non regge, la qualità scende invece di fermarsi",
-    "Se il collegamento con la TV cade, Sipario si ricollega da solo senza chiudere il video"
+    "Aggiornamenti: se la rete si ferma, Sipario riprova da solo e continua da dove era arrivato",
+    "Se qualcosa non va, ora dice che cosa, e c'è «Scarica dal browser»",
+    "Comprende le novità della 1.9.1: streaming sulla TV più veloce, scorta contro i buchi di internet, ricollegamento automatico"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.9.1-arm64-v8a.apk",
-      "size": 74950177,
-      "sha256": "0069914bc4d325fa7767c727912c395ddfea297ff3e66685f5e59242904ff31d"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.9.2-arm64-v8a.apk",
+      "size": 74951549,
+      "sha256": "9d8bdcda3a14a4a3f133c44b323f125517a4911d15faa7fe9d06f5907170bf9b"
     }
   }
 }
