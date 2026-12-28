@@ -1,18 +1,16 @@
 {
-  "code": 6,
-  "name": "1.4",
+  "code": 7,
+  "name": "1.4.1",
   "notes": [
-    "Sottotitoli scaricati insieme al video, in italiano quando esistono",
-    "Capitoli sulla barra del video e timer di spegnimento, anche in podcast",
-    "Playlist intere con un tocco: diventano una serie con gli episodi in ordine",
-    "Limite di spazio e copia di sicurezza, nelle Impostazioni",
-    "Widget «Continua a guardare» per la schermata iniziale"
+    "Se YouTube rifiuta le richieste, la coda fa una pausa e riprende da sola invece di segnare un errore",
+    "Il motore di download si aggiorna subito quando YouTube rifiuta",
+    "Una breve pausa tra un video e l'altro, per non farsi bloccare"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.4-arm64-v8a.apk",
-      "size": 74711509,
-      "sha256": "6be9093f6de914dae01c407cfed3b3b50a9349e9e2f9ee18be3d8a1b89ef453e"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.4.1-arm64-v8a.apk",
+      "size": 74715729,
+      "sha256": "fdfc6d65302309ce16cc6954c22d4bbb2a77a46e196b7746bf617173e105c9ca"
     }
   }
 }
