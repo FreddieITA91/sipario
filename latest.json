@@ -1,16 +1,19 @@
 {
-  "code": 19,
-  "name": "1.9.2",
+  "code": 20,
+  "name": "2.0",
   "notes": [
-    "Aggiornamenti: se la rete si ferma, Sipario riprova da solo e continua da dove era arrivato",
-    "Se qualcosa non va, ora dice che cosa, e c'è «Scarica dal browser»",
-    "Comprende le novità della 1.9.1: streaming sulla TV più veloce, scorta contro i buchi di internet, ricollegamento automatico"
+    "Salta gli sponsor da solo: nel player, in ascolto e sulla TV",
+    "Nuova grafica: Home più compatta, Impostazioni a gruppi, Download con spazio libero e coda da riordinare",
+    "In cartellone mostra gli ultimi video di ogni canale",
+    "Cerca una frase detta nei video e parti da lì (servono i sottotitoli)",
+    "Cartellone di notte, da accendere in Impostazioni, Download",
+    "Tieni premuta l'icona per riprendere un video o collegare la TV"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.9.2-arm64-v8a.apk",
-      "size": 74951549,
-      "sha256": "9d8bdcda3a14a4a3f133c44b323f125517a4911d15faa7fe9d06f5907170bf9b"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-2.0-arm64-v8a.apk",
+      "size": 75032729,
+      "sha256": "02c01d58e0209a3c8e88a51738e9d8ab2bc36ae5f86338ba0a53292245065f91"
     }
   }
 }
