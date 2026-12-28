@@ -1,15 +1,16 @@
 {
-  "code": 17,
-  "name": "1.9",
+  "code": 18,
+  "name": "1.9.1",
   "notes": [
-    "Da Esplora alla TV in streaming: il video parte in pochi secondi, senza pubblicità e senza scaricarlo",
-    "«Scarica e poi guarda»: la copia temporanea si cancella appena chiudi il video"
+    "Streaming sulla TV più veloce: parte prima e i salti avanti sono rapidi",
+    "Una scorta in memoria copre i buchi di internet; se la rete non regge, la qualità scende invece di fermarsi",
+    "Se il collegamento con la TV cade, Sipario si ricollega da solo senza chiudere il video"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.9-arm64-v8a.apk",
-      "size": 74927497,
-      "sha256": "e3d79c76d0874b40811aed0f49af7a3c4e69958cdf4a968afc4fb06afb3fa536"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.9.1-arm64-v8a.apk",
+      "size": 74950177,
+      "sha256": "0069914bc4d325fa7767c727912c395ddfea297ff3e66685f5e59242904ff31d"
     }
   }
 }
