@@ -1,16 +1,17 @@
 {
-  "code": 11,
-  "name": "1.4.5",
+  "code": 12,
+  "name": "1.5",
   "notes": [
-    "TV: corretto il video che restava fermo sul cerchio di caricamento dopo la scorta",
-    "TV: se la TV si blocca, l'app prova a farla ripartire da sola e, se non riesce, spiega cosa fare",
-    "TV: nuovo diario tecnico da copiare quando qualcosa non va"
+    "Collega la TV senza far partire un video: mostra le pagine che sfogli sul telefono",
+    "Con la TV collegata, «Guarda» fa partire i video direttamente lì",
+    "Esplora: «Guarda sulla TV» apre il video di YouTube sul televisore senza scaricarlo",
+    "Nella pagina della TV, il collegamento per copiare tutto lo schermo del telefono"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.4.5-arm64-v8a.apk",
-      "size": 74783421,
-      "sha256": "1a1899be1f012a7f10d1e51eaec2f35335ea877a70c4496ee99c560d284b2422"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.5-arm64-v8a.apk",
+      "size": 74828913,
+      "sha256": "e0770dd29ff893d6f5f439f43750589928593299f713901fbfbf164beddc6b04"
     }
   }
 }
