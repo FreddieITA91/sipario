@@ -1,19 +1,16 @@
 {
-  "code": 20,
-  "name": "2.0",
+  "code": 21,
+  "name": "2.1",
   "notes": [
-    "Salta gli sponsor da solo: nel player, in ascolto e sulla TV",
-    "Nuova grafica: Home più compatta, Impostazioni a gruppi, Download con spazio libero e coda da riordinare",
-    "In cartellone mostra gli ultimi video di ogni canale",
-    "Cerca una frase detta nei video e parti da lì (servono i sottotitoli)",
-    "Cartellone di notte, da accendere in Impostazioni, Download",
-    "Tieni premuta l'icona per riprendere un video o collegare la TV"
+    "Tieni premuto sul video per andare a velocità doppia",
+    "Nuova pagina Informazioni e licenze: crediti, privacy e software usato",
+    "Segnala un problema: prepara un testo da rileggere e inviare tu"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-2.0-arm64-v8a.apk",
-      "size": 75032729,
-      "sha256": "02c01d58e0209a3c8e88a51738e9d8ab2bc36ae5f86338ba0a53292245065f91"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-2.1-arm64-v8a.apk",
+      "size": 75087298,
+      "sha256": "a8b8bca7b6680c54a46a22377a27ee8c8075a01f30a9349d886b11ced8dd6e4c"
     }
   }
 }
