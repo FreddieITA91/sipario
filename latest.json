@@ -1,17 +1,16 @@
 {
-  "code": 10,
-  "name": "1.4.4",
+  "code": 11,
+  "name": "1.4.5",
   "notes": [
-    "TV: prima di partire carica una scorta di video, senza abbassare la qualità",
-    "TV: se la scorta finisce, la riempie tutta prima di ripartire invece di andare a scatti",
-    "TV: le copie per la TV mantengono la risoluzione dell'originale, oppure il Full HD se lo scegli",
-    "TV: ti avvisa se il telefono è sulla rete Wi-Fi più lenta"
+    "TV: corretto il video che restava fermo sul cerchio di caricamento dopo la scorta",
+    "TV: se la TV si blocca, l'app prova a farla ripartire da sola e, se non riesce, spiega cosa fare",
+    "TV: nuovo diario tecnico da copiare quando qualcosa non va"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.4.4-arm64-v8a.apk",
-      "size": 74775509,
-      "sha256": "8662e61d4504b4fec74399aa7ce46c98e6af0de6222f58149eb8560d11a5e3e3"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.4.5-arm64-v8a.apk",
+      "size": 74783421,
+      "sha256": "1a1899be1f012a7f10d1e51eaec2f35335ea877a70c4496ee99c560d284b2422"
     }
   }
 }
