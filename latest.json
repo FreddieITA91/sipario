@@ -1,15 +1,16 @@
 {
-  "code": 15,
-  "name": "1.8",
+  "code": 16,
+  "name": "1.8.1",
   "notes": [
-    "In Esplora: «Guarda tramite il telefono» scarica il video, lo manda alla TV senza la pubblicità di YouTube e alla fine lo cancella",
-    "In Impostazioni, Sulla TV: scegli quale dei due modi viene per primo"
+    "Le TV già usate si trovano subito, senza aspettare che si annuncino in rete",
+    "Se la TV non apre Sipario al primo colpo, chiudo quello che era rimasto aperto lì e riprovo da solo",
+    "Se il telefono sparisce, la pagina sulla TV si chiude da sola dopo un minuto"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.8-arm64-v8a.apk",
-      "size": 74900797,
-      "sha256": "d6f8f56f7383ec62281b8116c132deeec816e8a3403d1457567b6a9436b0d94e"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-1.8.1-arm64-v8a.apk",
+      "size": 74907261,
+      "sha256": "7be9c1627d49193b2edd82987d1f224014fd875f626fd4b4be0bddf98ad98840"
     }
   }
 }
