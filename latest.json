@@ -1,19 +1,17 @@
 {
-  "code": 25,
-  "name": "2.5",
+  "code": 27,
+  "name": "2.6",
   "notes": [
-    "Nuova interfaccia: in Home riparti subito dal video lasciato a metà",
-    "Cerca: un solo campo per titoli, frasi dette nei video, canali e YouTube",
-    "Pagina del titolo più semplice, con i capitoli a fotogrammi",
-    "I download sono dentro il Catalogo, YouTube e i film dentro Cerca",
-    "Gli avvisi degli aggiornamenti arrivano prima, anche ad app chiusa",
-    "Corretto il pulsante Home, che da «In cartellone» non rispondeva"
+    "Nuova scheda TV: i canali gratuiti in diretta, come cambiare ingresso al televisore",
+    "Si accende sull'ultimo canale; scorri sul video per cambiarlo",
+    "Solo audio a schermo spento, timer, schermo intero e invio alla TV",
+    "I tuoi canali anche in Home; tieni premuto un canale per aggiungerlo"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-2.5-arm64-v8a.apk",
-      "size": 75590042,
-      "sha256": "a937e4e85f76d7d823789323c2db9cc8fedec73890c24af0b81b93c5a261e8db"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-2.6-arm64-v8a.apk",
+      "size": 75776818,
+      "sha256": "44ffedd5bf0b6f177d5a816b26124674f52a04810a8fc2d1f5da5836e8f3d0ce"
     }
   }
 }
