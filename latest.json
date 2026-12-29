@@ -1,17 +1,19 @@
 {
-  "code": 24,
-  "name": "2.4",
+  "code": 25,
+  "name": "2.5",
   "notes": [
-    "Reazioni: quando guardate insieme, un tocco e la faccina sale sullo schermo di tutti",
-    "Anche per chi ascolta soltanto, con il nome di chi la manda",
-    "Chi non le vuole le nasconde sul proprio telefono",
-    "Serve la 2.4 su tutti i telefoni"
+    "Nuova interfaccia: in Home riparti subito dal video lasciato a metà",
+    "Cerca: un solo campo per titoli, frasi dette nei video, canali e YouTube",
+    "Pagina del titolo più semplice, con i capitoli a fotogrammi",
+    "I download sono dentro il Catalogo, YouTube e i film dentro Cerca",
+    "Gli avvisi degli aggiornamenti arrivano prima, anche ad app chiusa",
+    "Corretto il pulsante Home, che da «In cartellone» non rispondeva"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-2.4-arm64-v8a.apk",
-      "size": 75523586,
-      "sha256": "d232da330f4eb480406086f74a337abadad04a50ba8ed93bc18d5999bae29053"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-2.5-arm64-v8a.apk",
+      "size": 75590042,
+      "sha256": "a937e4e85f76d7d823789323c2db9cc8fedec73890c24af0b81b93c5a261e8db"
     }
   }
 }
