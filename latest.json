@@ -1,16 +1,18 @@
 {
-  "code": 21,
-  "name": "2.1",
+  "code": 23,
+  "name": "2.3",
   "notes": [
-    "Tieni premuto sul video per andare a velocità doppia",
-    "Nuova pagina Informazioni e licenze: crediti, privacy e software usato",
-    "Segnala un problema: prepara un testo da rileggere e inviare tu"
+    "Insieme più rapido: mostri il codice, l'altro telefono lo inquadra e il video parte da solo, anche in aereo",
+    "Ognuno sceglie se guardare o solo ascoltare, e i suoi sottotitoli",
+    "Blocca: niente più tocchi accidentali durante il video",
+    "Capitoli di lato, mentre il video continua",
+    "Toccando gli omini si apre Insieme; tenendoli premuti si accende o si spegne"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-2.1-arm64-v8a.apk",
-      "size": 75087298,
-      "sha256": "a8b8bca7b6680c54a46a22377a27ee8c8075a01f30a9349d886b11ced8dd6e4c"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-2.3-arm64-v8a.apk",
+      "size": 75504398,
+      "sha256": "0d4a1b8216b83ea25f6ae1d7d7e58c909d9be0506269dbf8e31f309e7927697b"
     }
   }
 }
