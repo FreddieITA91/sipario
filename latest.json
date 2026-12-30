@@ -1,18 +1,18 @@
 {
-  "code": 32,
-  "name": "3.1",
+  "code": 33,
+  "name": "3.2",
   "notes": [
-    "Film in cinque sezioni: Scopri, In TV, I miei, Viaggio, In due",
-    "In TV: i film sui canali che si vedono, con avviso prima dell'inizio",
-    "Viaggio: scelgo e scarico i film per le ore senza rete",
-    "I miei: diario dei film visti, con il voto",
-    "In due: scegliete il film insieme, ognuno dal suo telefono"
+    "Avvisi per qualunque programma TV: solo una volta o per tutte le prossime puntate",
+    "Viaggio ha la sua sezione: film, video del catalogo o dei canali che segui",
+    "La scaletta del viaggio va in fila come una playlist, da guardare o da ascoltare",
+    "Barra nuova: Home, Film, TV, Viaggio, Catalogo; la ricerca è in cima alla Home",
+    "I film in TV sono nella scheda TV"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-3.1-arm64-v8a.apk",
-      "size": 76081952,
-      "sha256": "a32014e58b2043f793828c0416affa31dfe8503c829fa51676a69e4e6dd0fd47"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-3.2-arm64-v8a.apk",
+      "size": 76162748,
+      "sha256": "386de534b69ef20b1d11f94763cf8d961efc16b1cc59a540f100d706f9f7fe64"
     }
   }
 }
