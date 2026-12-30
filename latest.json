@@ -1,16 +1,17 @@
 {
-  "code": 30,
-  "name": "2.9",
+  "code": 31,
+  "name": "3.0",
   "notes": [
-    "Fuori dall'Italia: in cima i canali che si vedono da dove sei",
-    "Se un canale trasmette solo in Italia, Sipario lo dice invece di un errore 403",
-    "Quando rientri i canali tornano da soli"
+    "Nuova scheda Film: film interi e trailer, si guardano subito senza scaricarli",
+    "Grafica rinnovata in tutta l'app",
+    "TV: solo i canali che si vedono da dove sei, con la guida dei programmi",
+    "TV: scorri sui bordi per luminosità e volume"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-2.9-arm64-v8a.apk",
-      "size": 75803928,
-      "sha256": "45291208a83333897a9542c1be3c8a317b94d42dd19c46ea1a689ead565524db"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-3.0-arm64-v8a.apk",
+      "size": 75928752,
+      "sha256": "80a47dd23d20e68862816e29530382756623764d143949ebb44adc3f601f4e5e"
     }
   }
 }
