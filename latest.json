@@ -1,17 +1,17 @@
 {
-  "code": 27,
-  "name": "2.6",
+  "code": 29,
+  "name": "2.8",
   "notes": [
-    "Nuova scheda TV: i canali gratuiti in diretta, come cambiare ingresso al televisore",
-    "Si accende sull'ultimo canale; scorri sul video per cambiarlo",
-    "Solo audio a schermo spento, timer, schermo intero e invio alla TV",
-    "I tuoi canali anche in Home; tieni premuto un canale per aggiungerlo"
+    "Tutti i canali si aprono dentro Sipario: Rai, Mediaset, TV8, Cielo, Sky TG24 e gli altri",
+    "Se il flusso diretto non va, parte da solo il lettore del sito, nella scheda TV",
+    "Se il sito chiede il consenso, la domanda si apre subito e per intero",
+    "Home nuova: ogni funzione ha la sua tessera; i titoli sono nel Catalogo"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-2.6-arm64-v8a.apk",
-      "size": 75776818,
-      "sha256": "44ffedd5bf0b6f177d5a816b26124674f52a04810a8fc2d1f5da5836e8f3d0ce"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-2.8-arm64-v8a.apk",
+      "size": 75794376,
+      "sha256": "272d12a78bc10a1d7c4308584eb13bf0b22f189e3a4096c65acd144a6df321cc"
     }
   }
 }
