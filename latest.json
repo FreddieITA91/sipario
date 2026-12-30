@@ -1,17 +1,16 @@
 {
-  "code": 29,
-  "name": "2.8",
+  "code": 30,
+  "name": "2.9",
   "notes": [
-    "Tutti i canali si aprono dentro Sipario: Rai, Mediaset, TV8, Cielo, Sky TG24 e gli altri",
-    "Se il flusso diretto non va, parte da solo il lettore del sito, nella scheda TV",
-    "Se il sito chiede il consenso, la domanda si apre subito e per intero",
-    "Home nuova: ogni funzione ha la sua tessera; i titoli sono nel Catalogo"
+    "Fuori dall'Italia: in cima i canali che si vedono da dove sei",
+    "Se un canale trasmette solo in Italia, Sipario lo dice invece di un errore 403",
+    "Quando rientri i canali tornano da soli"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-2.8-arm64-v8a.apk",
-      "size": 75794376,
-      "sha256": "272d12a78bc10a1d7c4308584eb13bf0b22f189e3a4096c65acd144a6df321cc"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-2.9-arm64-v8a.apk",
+      "size": 75803928,
+      "sha256": "45291208a83333897a9542c1be3c8a317b94d42dd19c46ea1a689ead565524db"
     }
   }
 }
