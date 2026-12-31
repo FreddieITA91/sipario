@@ -1,18 +1,16 @@
 {
-  "code": 35,
-  "name": "3.3",
+  "code": 37,
+  "name": "3.3.2",
   "notes": [
-    "Sottotitoli da accendere e spegnere ovunque ci siano: catalogo, film, canali TV, Viaggio, Insieme e sul televisore",
-    "Nelle impostazioni scegli quando partono da soli: se servono, sempre o mai",
-    "Film: la lingua segnata è quella che il video ha davvero, e si può scegliere tra quelle disponibili",
-    "Titoli dei film corretti",
-    "Home riordinata: catalogo e film in streaming non si confondono più"
+    "Film solo con voce vera, in italiano o in inglese: il doppiaggio artificiale di YouTube non viene più usato",
+    "Sottotitoli: via le traduzioni automatiche sbagliate, restano quelli scritti da persone o nella lingua originale",
+    "All'estero ci sono solo i film che si vedono dal Paese in cui sei, e si aggiornano quando passi il confine"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-3.3-arm64-v8a.apk",
-      "size": 76211304,
-      "sha256": "fe21024ef4985784ffb12954dc58a2be346df59f81f23cd6dcaa95ac4a15614e"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-3.3.2-arm64-v8a.apk",
+      "size": 76234500,
+      "sha256": "5305bf25ae9d20543f2654ac42b79ae576f9311c7b3db7e0943ec488f8bd34cf"
     }
   }
 }
