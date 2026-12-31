@@ -1,18 +1,18 @@
 {
-  "code": 33,
-  "name": "3.2",
+  "code": 35,
+  "name": "3.3",
   "notes": [
-    "Avvisi per qualunque programma TV: solo una volta o per tutte le prossime puntate",
-    "Viaggio ha la sua sezione: film, video del catalogo o dei canali che segui",
-    "La scaletta del viaggio va in fila come una playlist, da guardare o da ascoltare",
-    "Barra nuova: Home, Film, TV, Viaggio, Catalogo; la ricerca è in cima alla Home",
-    "I film in TV sono nella scheda TV"
+    "Sottotitoli da accendere e spegnere ovunque ci siano: catalogo, film, canali TV, Viaggio, Insieme e sul televisore",
+    "Nelle impostazioni scegli quando partono da soli: se servono, sempre o mai",
+    "Film: la lingua segnata è quella che il video ha davvero, e si può scegliere tra quelle disponibili",
+    "Titoli dei film corretti",
+    "Home riordinata: catalogo e film in streaming non si confondono più"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-3.2-arm64-v8a.apk",
-      "size": 76162748,
-      "sha256": "386de534b69ef20b1d11f94763cf8d961efc16b1cc59a540f100d706f9f7fe64"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-3.3-arm64-v8a.apk",
+      "size": 76211304,
+      "sha256": "fe21024ef4985784ffb12954dc58a2be346df59f81f23cd6dcaa95ac4a15614e"
     }
   }
 }
