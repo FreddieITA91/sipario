@@ -1,16 +1,16 @@
 {
-  "code": 37,
-  "name": "3.3.2",
+  "code": 38,
+  "name": "3.4",
   "notes": [
-    "Film solo con voce vera, in italiano o in inglese: il doppiaggio artificiale di YouTube non viene più usato",
-    "Sottotitoli: via le traduzioni automatiche sbagliate, restano quelli scritti da persone o nella lingua originale",
-    "All'estero ci sono solo i film che si vedono dal Paese in cui sei, e si aggiornano quando passi il confine"
+    "Catalogo diviso per temi, autori, collezioni o data, con i titoli già iniziati in alto",
+    "«Insieme» sullo stesso Wi-Fi: chi guida aspetta che il video arrivi anche all'altro telefono",
+    "«Insieme» anche con i film in streaming, senza scaricarli. Serve la 3.4 su tutti e due i telefoni"
   ],
   "apk": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-3.3.2-arm64-v8a.apk",
-      "size": 76234500,
-      "sha256": "5305bf25ae9d20543f2654ac42b79ae576f9311c7b3db7e0943ec488f8bd34cf"
+      "url": "https://raw.githubusercontent.com/FreddieITA91/sipario/main/Sipario-3.4-arm64-v8a.apk",
+      "size": 76266532,
+      "sha256": "2c993dabfa7696bc64013ae097eeb351a3557264a41a9cc87a76d488a2a46fe5"
     }
   }
 }
